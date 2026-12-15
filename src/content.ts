@@ -1,0 +1,202 @@
+export type Shot = {
+  file: string
+  alt: string
+  caption: string
+  w: number
+  h: number
+}
+
+export const release = {
+  pageUrl: 'https://github.com/Marcus-devfs/fps-blackwoord/releases/latest',
+  repoUrl: 'https://github.com/Marcus-devfs/fps-blackwoord',
+  zipUrl:
+    'https://github.com/Marcus-devfs/fps-blackwoord/releases/download/mac-latest/TheLastCounty-Mac.zip',
+  tag: 'mac-latest',
+  commit: 'b5eb90d',
+  published: '15 de dezembro de 2026',
+  file: 'TheLastCounty-Mac.zip',
+  platform: 'macOS 13 ou superior',
+  arch: 'Apple Silicon (arm64)',
+  status: 'Versão inicial, em desenvolvimento',
+}
+
+export const shots = {
+  morning: {
+    file: 'blackwood-morning.jpg',
+    alt: 'Rua principal de Blackwood de manhã, com a delegacia de tijolos, calçada e montanhas.',
+    caption: 'Rua principal de Blackwood',
+    w: 1600,
+    h: 900,
+  },
+  night: {
+    file: 'blackwood-night.jpg',
+    alt: 'Rua de Blackwood à noite, com a lua sobre os telhados.',
+    caption: 'Blackwood à noite',
+    w: 1400,
+    h: 787,
+  },
+  church: {
+    file: 'church.jpg',
+    alt: 'Capela de madeira branca ao lado do cemitério, cercado por pinheiros.',
+    caption: 'Capela e cemitério',
+    w: 1600,
+    h: 900,
+  },
+  gas: {
+    file: 'gas.jpg',
+    alt: 'Posto de gasolina na beira da estrada, com cobertura, oficina e carros parados.',
+    caption: 'Posto na Rota 9',
+    w: 1600,
+    h: 900,
+  },
+  bar: {
+    file: 'bar.jpg',
+    alt: 'Interior do bar, com paredes vermelhas, balcão, mesas e uma mesa de sinuca.',
+    caption: 'Bar Cervo Negro',
+    w: 1400,
+    h: 787,
+  },
+  lake: {
+    file: 'lake.jpg',
+    alt: 'Lago pequeno entre pinheiros e árvores secas, com montanhas ao fundo.',
+    caption: 'Lago',
+    w: 1600,
+    h: 900,
+  },
+  cabin: {
+    file: 'cabin.jpg',
+    alt: 'Cabana no fim de uma trilha no bosque.',
+    caption: 'Cabana no bosque',
+    w: 1600,
+    h: 900,
+  },
+  bridge: {
+    file: 'bridge.jpg',
+    alt: 'Ponte de concreto sobre o rio, ligando o campo a uma cidade ao longe, entre pinheiros.',
+    caption: 'Ponte do rio Ash',
+    w: 1800,
+    h: 1012,
+  },
+  voss: {
+    file: 'voss.jpg',
+    alt: 'Propriedade murada com portão de ferro e uma casa de telhado vermelho, ao pé de um morro de pinheiros.',
+    caption: 'Propriedade nos arredores de Ashford',
+    w: 1600,
+    h: 900,
+  },
+  hollow: {
+    file: 'hollow.jpg',
+    alt: 'Paisagem de Hollow Creek, fora do centro de Ashford.',
+    caption: 'Hollow Creek',
+    w: 1400,
+    h: 787,
+  },
+  drive: {
+    file: 'live-drive.jpg',
+    alt: 'Caminhonete vista por trás, a 52 km/h, numa estrada de terra entre pinheiros, com o painel do jogo na tela.',
+    caption: 'Na estrada, a caminho de Ashford',
+    w: 2000,
+    h: 1300,
+  },
+  whitaker: {
+    file: 'live-whitaker.jpg',
+    alt: 'Caminhonete bordô na estrada, com a placa Fazenda Whitaker e montanhas ao fundo.',
+    caption: 'Estrada da Fazenda Whitaker',
+    w: 1800,
+    h: 1170,
+  },
+  road: {
+    file: 'live-road.jpg',
+    alt: 'Caminhonete seguindo por uma estrada aberta, entre pinheiros, em direção a um povoado.',
+    caption: 'Cruzando o condado de caminhonete',
+    w: 1800,
+    h: 1170,
+  },
+  wheel: {
+    file: 'live-wheel.jpg',
+    alt: 'Vista de dentro da caminhonete, com o capô e o para-brisa abertos para a estrada entre pinheiros.',
+    caption: 'Ao volante',
+    w: 1600,
+    h: 1040,
+  },
+  kettleLive: {
+    file: 'live-kettle.jpg',
+    alt: 'Rua de Ashford com o Copper Kettle à direita, a lavanderia à esquerda e carros estacionados.',
+    caption: 'Copper Kettle, em Ashford',
+    w: 1800,
+    h: 1170,
+  },
+  tan: {
+    file: 'live-tan.jpg',
+    alt: 'Rua de Ashford com a Ferragens Tan, a farmácia e um carro branco parado no meio-fio.',
+    caption: 'Ferragens Tan e a farmácia',
+    w: 1800,
+    h: 1170,
+  },
+  pistolLive: {
+    file: 'live-pistol.jpg',
+    alt: 'Pistola .45 na mão do jogador, na calçada em frente à delegacia de tijolos.',
+    caption: 'Pistola .45, na rua da delegacia',
+    w: 1800,
+    h: 1170,
+  },
+  reload: {
+    file: 'live-reload.jpg',
+    alt: 'Jogador recarregando a pistola numa estrada, com montanhas e uma casa à direita.',
+    caption: 'Recarregando na estrada',
+    w: 1800,
+    h: 1170,
+  },
+  sheriffLive: {
+    file: 'live-sheriff.jpg',
+    alt: 'Interior da delegacia, com moradores no balcão e a xerife de chapéu atrás do atendimento.',
+    caption: 'Delegacia do condado',
+    w: 1800,
+    h: 1170,
+  },
+  ruth: {
+    file: 'live-ruth.jpg',
+    alt: 'Xerife Ruth Calloway de chapéu, de pé na delegacia, durante um diálogo com Harper.',
+    caption: 'Conversa com a xerife Ruth Calloway',
+    w: 1800,
+    h: 1170,
+  },
+  journal: {
+    file: 'live-journal.jpg',
+    alt: 'Tela do diário de investigação, com missões, inventário de armas e documentos coletados.',
+    caption: 'Diário de investigação',
+    w: 1800,
+    h: 1170,
+  },
+  menu: {
+    file: 'live-menu.jpg',
+    alt: 'Menu principal de THE LAST COUNTY sobre a rua de Blackwood, com as opções Continuar e Novo Jogo.',
+    caption: 'Menu principal',
+    w: 1600,
+    h: 1040,
+  },
+} satisfies Record<string, Shot>
+
+export const gallery: Shot[] = [
+  shots.drive,
+  shots.whitaker,
+  shots.road,
+  shots.wheel,
+  shots.kettleLive,
+  shots.tan,
+  shots.pistolLive,
+  shots.reload,
+  shots.sheriffLive,
+  shots.ruth,
+  shots.journal,
+  shots.menu,
+  shots.night,
+  shots.church,
+  shots.lake,
+  shots.bridge,
+  shots.cabin,
+  shots.bar,
+  shots.gas,
+  shots.voss,
+  shots.hollow,
+]
